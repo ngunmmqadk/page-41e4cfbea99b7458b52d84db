@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e4c8496cd2f7589164bd2a98",
+  "owner": "ngunmmqadk",
+  "repo": "page-41e4cfbea99b7458b52d84db",
+  "title": "超实惠机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "41e4cfbea99b7458b52d84db",
+      "a": "超实惠机场",
+      "b": "机场官网线路发布页",
+      "entity": "超实惠机场",
+      "brand": "超实惠机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "40c69c02617ba35f66f4a28c557cbe763d53014fd84c81e985b35efbfded6414",
+      "content": {
+        "primary_entity": "超实惠机场",
+        "keyword1": "超实惠机场",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，超实惠机场提供基础版、旗舰版、团队版三档可选，覆盖轻量上网到多设备团队使用。基础版每月 100GB 流量、3 台设备在线，适合个人日常；旗舰版每月 300GB、5 台设备，带 IPLC 专线游戏加速；团队版每月 1000GB、20 台设备，可定制路由。年付享有更低月均成本，订阅前先确认设备数量与流量需求。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选择",
+          "AI_HERO_INTRO": "超实惠机场围绕不同设备规模与流量需求设计套餐，从单人轻量到团队协作均有对应方案，并支持主流客户端导入订阅使用。",
+          "AI_VISUAL_TITLE": "超实惠机场套餐对比",
+          "AI_HIGHLIGHT_1": "基础版 100GB 月流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备在线",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURES_INTRO": "按设备数量、流量大小与线路类型区分套餐，便于快速定位合适方案。",
+          "AI_FEATURE_TITLE_1": "设备规模匹配",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按实际联网设备数量选择。",
+          "AI_FEATURE_TITLE_2": "流量档位清晰",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB、1000GB 三档，轻度浏览到高频使用均有覆盖。",
+          "AI_FEATURE_TITLE_3": "线路差异可选",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供专线或高带宽节点，普通线路节点池满足日常需要。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别约 ¥150、¥350、¥850，长期使用年付更省。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅后即可使用；不同平台适配情况以客户端文档为准。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择套餐到配置订阅，三步完成基本设置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "结合设备数量与每月流量，在基础版、旗舰版、团队版中挑选。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "查看所用设备系统与客户端版本，确认满足订阅导入条件。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端文档，将订阅信息导入并完成节点连接。",
+          "AI_FAQ_TITLE": "常见问答",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐主要差别在哪里？",
+          "AI_FAQ_ANSWER_1": "基础版适合少数设备轻量使用；旗舰版流量与设备数更多，并含 IPLC 专线优化；团队版面向多设备与高流量场景，支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，折算月均成本低于对应月付价格，适合长期使用。",
+          "AI_FAQ_QUESTION_3": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台；超出数量可能导致连接受限。",
+          "AI_FAQ_QUESTION_4": "怎样把订阅导入客户端？",
+          "AI_FAQ_ANSWER_4": "先按设备系统选择合适客户端，再参考该客户端文档中的订阅导入说明，填写订阅信息后即可获取节点。",
+          "AI_FAQ_QUESTION_5": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "每月流量按套餐额度计算，用尽后当周期内速度或连接可能受限，建议根据实际用量升级套餐或等待下月重置。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定套餐，按步骤导入订阅即刻开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hongkangdayaofang.com",
+    "host": "hongkangdayaofang.com"
+  },
+  "file_hashes": {
+    "index.html": "679cfa81161aac6402e103633b6f6fc949f8bb28ee3b3de0f2420ebda228ba42",
+    "sitemap.xml": "dec7cf86d95beb3ac8238dd9738eca246cfb8e8aee2553a4477f9f9830e72ce4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "70839da03528dad6e9ae5da088bab117131fb0c420fb198028e8465fed3f0596",
+    "robots.txt": "2f27b9dd5137000677260e5c4f50026786d33e34f696bfdc0c79e1f76fc72ed2",
+    "eda1f86919825dea990c834ce493346d.txt": "36cd93bfc8ea5fcad8db648261935efa6afcdf3279539e4c984448dd61f8792d"
+  },
+  "revision": "cf1467ece9ce8be2640b7d85e5a9b1882dbf2c3c12181c3f61ecae0ef71ad148"
+}
